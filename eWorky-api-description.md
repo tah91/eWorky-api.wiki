@@ -1,4 +1,5 @@
-# What is eWorky ?
+
+What is eWorky ?
 
 eWorky is a Website which gathers information about workplaces all around the world. Using eWorky.com will enable you to quickly find the perfect spot to work that will match all your expectations. You will know its precise location, what pieces of furniture, facilities (meeting room, offices, professional workplaces…) or electronic devices (beamer, free Wifi, catering service…) are available. On top of that, it will soon be possible to book spaces online on eWorky.com.
 EWorky is also a community, where people can share their tips and tricks about the workplaces they know and discover some others.
@@ -27,4 +28,4 @@ For the moment, only get calls are implemented for the api. The response will lo
 
 Meta will tell you if the request has succeded, in this case all the data will be in response. Look at the reference to see what it can be.
 
-Here is a small html sample to see what you can do
+[Here](https://github.com/tah91/eWorky-api) is a small html sample to see what you can do
