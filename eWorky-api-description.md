@@ -26,3 +26,5 @@ For the moment, only get calls are implemented for the api. The response will lo
 `
 
 Meta will tell you if the request has succeded, in this case all the data will be in response. Look at the reference to see what it can be.
+
+Here is a small html sample to see what you can do
