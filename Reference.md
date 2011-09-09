@@ -88,7 +88,7 @@ _Parameters :_
 
 _Return type :_
 
-an array of [[ _localisation_ ]]
+an array of [[localisation]]
 
 
 
