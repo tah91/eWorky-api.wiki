@@ -1,13 +1,13 @@
 ### Mapping for the _type_ parameter :
 
-* 0 : Spot Wifi
-* 1 : Café / Restaurant
-* 2 : Bibliothèque / Musée
-* 3 : Espace public numérique / Cybercafé
-* 4 : Espace voyageurs
-* 5 : Hôtel
-* 6 : Télécentre
-* 7 : Centre d'affaires
-* 8 : Espace de coworking
-* 9 : Hôtel d'entreprises
-* 10 : Lieu privé
+* 0 : Wifi hotspot
+* 1 : Cafe / Restaurant
+* 2 : Librairy / Museum
+* 3 : Internet cafe
+* 4 : Traveler lounge
+* 5 : Hotel
+* 6 : Telecentre
+* 7 : Business lounge
+* 8 : Coworking space
+* 9 : Corporate centre
+* 10 : Private place
