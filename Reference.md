@@ -26,27 +26,11 @@ The parameter used in the query can be array of int (for exemple the **types** p
 * 3 : Parking
 * 4 : Handicap
 
-### Localisation :
-
-* **id** _int_ : internal id of the place
-* **name** _string_ : name of the place
-* **latitude** _double_ : latitude of the place
-* **longitude** _double_ : longitude of the place
-* **description** _string_ : a short description of the place
-* **image** _string_ : an url of an image of the place
-* **address** _string_ : address of the place
-* **city** _string_ : city of the place
-* **type** _string_ : type of the place, see what it can be
-* **url** _string_ : the eworky url of the place
-* **rating** _string_ : the average rating by eworky members
-* **comments** _array of comment_ : list of comment given by eworky members
-* **fans** _array of member_ : list of eworky member who like this place
-
 ### Comment :
 
 * **id** _int_ : internal id of the comment
 * **date** _string_ : name of the place
-* **author** _member_ : object containing description of the post author
+* **author** _member_ : object containing description of the post author, see [[Member]]
 * **post** _string_ : content of the post
 * **rating** _int_ : user rating of the overall quality of a place
 * **ratingPrice** _int_ : user rating about the price in the place
@@ -74,16 +58,18 @@ The parameter used in the query can be array of int (for exemple the **types** p
 ## Search
 
 _example of url :_
+
 http://www.eworky.com/api/localisation/search
 
 _HTTP Method : _
+
 GET
 
 _Parameters :_
 
 * **place** _string_ (required) :  the place near where you want places (e.g. : Paris or 91940 or anything else)
-* **types** _array of int_ : filter the type of places. if empty, all kind of places will be searched. (ex : [1,5] will only look for _Café / Restaurant_ and _Hôtel_ )
-* **features** _array of int_ : filter the features of places. if empty, places with any features will be searched. (ex : [0,1] will only look for places with _wifi_ and _coffee_)
+* **types** _array of int_ : filter the [[types]] of places. if empty, all kind of places will be searched. (ex : [1,5] will only look for _Café / Restaurant_ and _Hôtel_ )
+* **features** _array of int_ : filter the [[features]] of places. if empty, places with any features will be searched. (ex : [0,1] will only look for places with _wifi_ and _coffee_)
 * **maxCount** _int_ : the max number of places that are fetched, default value is 30.
 
 _Return type :_
