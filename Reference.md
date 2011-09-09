@@ -1,13 +1,13 @@
 # General
 
-The parameters used in the query can be array of int (for exemple the **types** parameter of search action), in this case the array elements should be comma separated (e.g. [1,5])
+The parameters used in the query can be array of int (for exemple the [[types]] parameter of search action), in this case the array elements should be comma separated (e.g. [1,5])
 
 # Types
 
 Here are the enumeration used for the parameters :
 
-* [[Type]]
-* [[Feature]]
+* [[types]]
+* [[features]]
 
 And the object types that are returned in action response
 
@@ -23,9 +23,9 @@ _To search for [[localisation]], given a place and some optional criteria_
 
 _example of url :_
 
-http://www.eworky.com/api/localisation/search?place=paris&json=1
+http://www.eworky.com/api/localisation/search?place=paris&features=[0,1]&json=1
 
-_HTTP Method : _
+_HTTP Method :_
 
 GET
 
