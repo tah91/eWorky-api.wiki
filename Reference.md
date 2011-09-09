@@ -1,65 +1,29 @@
 # General
 
-The parameter used in the query can be array of int (for exemple the **types** parameter of search action), in this case the array elements should be comma separated (e.g. [1,5])
+The parameters used in the query can be array of int (for exemple the **types** parameter of search action), in this case the array elements should be comma separated (e.g. [1,5])
 
 # Types
 
-### Mapping for the _type_ parameter :
+Here are the enumeration used for the parameters :
 
-* 0 : Spot Wifi
-* 1 : Café / Restaurant
-* 2 : Bibliothèque / Musée
-* 3 : Espace public numérique / Cybercafé
-* 4 : Espace voyageurs
-* 5 : Hôtel
-* 6 : Télécentre
-* 7 : Centre d'affaires
-* 8 : Espace de coworking
-* 9 : Hôtel d'entreprises
-* 10 : Lieu privé
+* [[Type]]
+* [[Feature]]
 
-### Mapping for the _feature_ parameter:
+And the object types that are returned in action response
 
-* 0 : Wifi
-* 1 : Coffee
-* 2 : Resto
-* 3 : Parking
-* 4 : Handicap
-
-### Comment :
-
-* **id** _int_ : internal id of the comment
-* **date** _string_ : name of the place
-* **author** _member_ : object containing description of the post author, see [[Member]]
-* **post** _string_ : content of the post
-* **rating** _int_ : user rating of the overall quality of a place
-* **ratingPrice** _int_ : user rating about the price in the place
-* **ratingWifi** _int_ : user rating about the wifi quality in the place
-* **ratingDispo** _int_ : user rating about the availability in the place
-* **ratingWelcome** _int_ : user rating about the reception in the place
-
-### Member :
-
-* **id** _int_ : internal id of the member
-* **firstName** _string_ : first name of the member
-* **lastName** _string_ : last name of the member
-* **avatar** _string_ : url of the avatar of the member
-* **companyName** _string_ : company name of the member
-* **city** _string_ : city of the member
-* **profile** _string_ : profile of the member it can be : 
-* **description** _string_ : a short description of the member
-* **twitter** _string_ : twitter url of the member
-* **facebook** _string_ : facebook url of the member
-* **linkedin** _string_ : linkedin url of the member
-* **viadeo** _string_ : viadeo url of the member
+* [[localisation]]
+* [[comment]]
+* [[member]]
 
 # Actions
 
 ## Search
 
+_To search for [[localisation]], given a place and some optional criteria_
+
 _example of url :_
 
-http://www.eworky.com/api/localisation/search
+http://www.eworky.com/api/localisation/search?place=paris&json=1
 
 _HTTP Method : _
 
