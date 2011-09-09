@@ -32,7 +32,7 @@ GET
 _Parameters :_
 
 * **place** _string_ (required) :  the place near where you want places (e.g. : Paris or 91940 or anything else)
-* **types** _array of int_ : filter the [[types]] of places. if empty, all kind of places will be searched. (ex : [1,5] will only look for _Café / Restaurant_ and _Hôtel_ )
+* **types** _array of int_ : filter the [[types]] of places. if empty, all kind of places will be searched. (ex : [1,5] will only look for _Cafe / Restaurant_ and _Hotel_ )
 * **features** _array of int_ : filter the [[features]] of places. if empty, places with any features will be searched. (ex : [0,1] will only look for places with _wifi_ and _coffee_)
 * **maxCount** _int_ : the max number of places that are fetched, default value is 30.
 
