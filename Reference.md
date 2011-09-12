@@ -1,5 +1,11 @@
 # General
 
+There are three kind of output format available : json, jsonp and xml
+
+* to get jsonp, put the extra param **jsoncallback=?** add the end of your query
+* to get json, put the extra param **json=?** add the end of your query
+* to get xml, no extra param as it is the default  format
+
 The parameters used in the query can be array of int (for exemple the [[types]] parameter of search action), in this case the array elements should be comma separated (e.g. [1,5])
 
 # Types
