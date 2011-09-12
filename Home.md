@@ -18,9 +18,9 @@ You can find the list of all actions availables, with their parameters, and a de
 
 # Getting started
 
-For the moment, only get calls are implemented for the api. The response will look like this :
+For the moment, only get calls are implemented for the api. The response will look like this for json output:
 
-`
+<pre>
 {
   "meta": {
     "statusCode": 200,
@@ -28,8 +28,20 @@ For the moment, only get calls are implemented for the api. The response will lo
   },
   "response": …
 }
-`
+</pre>
+
+and for xml output :
+
+    <OutputOfListOfLocalisationJson xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <meta>
+        <statusCode>200</statusCode>
+        <message>SUCCESS</message>
+      </meta>
+      <response>
+      ...
+      </response>
+    </OutputOfListOfLocalisationJson>
 
 Meta will tell you if the request has succeded, in this case all the data will be in response. Look at the reference to see what it can be.
 
-[Here](https://github.com/tah91/eWorky-api) is a small html sample to see what you can do.
+[Here](https://github.com/tah91/eWorky-api) are two small samples (html + android) to see what you can do.
