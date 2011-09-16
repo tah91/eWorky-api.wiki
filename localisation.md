@@ -11,5 +11,6 @@
 * **type** _string_ : type of the place, see what it can be
 * **url** _string_ : the eworky url of the place
 * **rating** _string_ : the average rating by eworky members
+* **amenities** _array of string_ : the list of amenities of this place
 * **comments** _array of comment_ : list of [[comment]] given by eworky members
 * **fans** _array of member_ : list of eworky [[member]] who like this place
