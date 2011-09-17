@@ -10,7 +10,7 @@ EWorky is also a community, where people can share their tips and tricks about t
 
 # The api 
 
-eWorky  API allows developers to access eWorky core functionalities :  you can search for a workingplace given an address, or coordinates, it will give you a list of places  with the details (description, rating, image, amenities…) , the comments on each place, the eworky fans of each place. It also provide a way of fetching member details (their favorite places, description, avatar, twitter, etc)
+eWorky  API allows developers to access eWorky core functionalities :  you can search for a workingplace given an address, or coordinates,you can filter by type (wifi spot, buisness loung etc...), by available features (wifi, cafe etc), by location type (coworking place, library etc). It will give you a list of places  with the details (description, rating, image, amenities…) , the comments on each place, the eworky fans of each place. It also provide a way of fetching member details (their favorite places, description, avatar, twitter, etc)
 
 # Reference
 
