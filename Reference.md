@@ -78,5 +78,23 @@ _Return type :_
 
 an [[localisation]]
 
+## Connect
 
+_To get connected_
 
+_example of url :_
+
+http://www.eworky.com/api/localisation/connect&json=1
+
+_HTTP Method :_
+
+POST
+
+_Parameters :_
+
+* **login** _string_ :  your login (e.g. : login@example.com)
+* **password** _string_ :  your password (e.g. : pwd)
+
+_Return type :_
+
+an [[auth]] response, giving data about the user, especially his token
