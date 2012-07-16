@@ -18,7 +18,7 @@ You can find the list of all actions availables, with their parameters, and a de
 
 # Getting started
 
-For the moment, only get calls are implemented for the api. The response will look like this for json output:
+The response will look like this for json output:
 
 <pre>
 {
