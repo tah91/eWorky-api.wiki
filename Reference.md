@@ -72,7 +72,7 @@ GET
 
 _Parameters :_
 
-* **id** _id_ :  the if of the place you are looking for (e.g. : 2)
+* **id** _int_ :  the if of the place you are looking for (e.g. : 2)
 
 _Return type :_
 
