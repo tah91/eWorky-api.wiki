@@ -58,6 +58,25 @@ _Return type :_
 
 an array of [[localisation]]
 
+## Details
+
+_To get a specific[[localisation]], given its id_
+
+_example of url :_
+
+http://www.eworky.com/api/localisation/details?id=2&json=1
+
+_HTTP Method :_
+
+GET
+
+_Parameters :_
+
+* **id** _id_ :  the if of the place you are looking for (e.g. : 2)
+
+_Return type :_
+
+an [[localisation]]
 
 
 
